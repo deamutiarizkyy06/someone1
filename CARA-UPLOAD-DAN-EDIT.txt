@@ -1,0 +1,41 @@
+PANDUAN UPLOAD & PENGATURAN — UNTUK FASHA MAULANA SUFI
+======================================================
+
+1. CARA MENGATUR WA_NUMBER (Tombol Balas ke WhatsApp)
+   Buka file index.html pakai Notepad (Windows), TextEdit Plain Text (Mac),
+   atau VS Code. Cari bagian `window.PENGATURAN_WEB = {` di baris-baris awal
+   setelah <body>:
+
+   - MODE PRIVAT (DEFAULT — sudah aktif sekarang):
+     WA_NUMBER: "",
+     Nomor teleponmu TIDAK tertulis di kode web publik.
+     Tombol WhatsApp otomatis disembunyikan dan diganti tombol "Salin Balasan".
+
+   - MODE LANGSUNG KE WHATSAPP:
+     Isi dengan format kode negara 62 tanpa tanda + dan tanpa spasi:
+     WA_NUMBER: "6281234567890",
+     (Catatan: karena link hosting publik bisa dibuka siapa saja yang pegang
+     tautannya, nomor WA yang ditulis di kode juga bisa terlihat lewat Inspect /
+     View Source.)
+
+2. CARA MENGGANTI FOTO POLAROID (Opsional)
+   Taruh 2 file foto di folder yang SAMA persis dengan index.html dengan nama:
+   - foto-1.jpg
+   - foto-2.jpg
+   Kalau tidak dipasang, ilustrasi pantai & kerapu coklat bawaan tetap tampil
+   otomatis tanpa gambar rusak.
+
+3. CARA UPLOAD KE NETLIFY DROP (Gratis)
+   - Ekstrak file zip ini ke satu folder (misalnya: untuk-fasha).
+   - Pastikan index.html berada langsung di dalam folder tersebut (bukan tersembunyi
+     dua lapis).
+   - Buka https://app.netlify.com/drop di browser laptop.
+   - Drag & drop folder `untuk-fasha` ke area upload.
+   - Login / daftar akun gratis agar link-nya tersimpan permanen.
+   - (Opsional) Ganti nama link di pengaturan situs agar lebih rapi.
+
+4. PREVIEW GAMBAR DI WHATSAPP (Opsional)
+   Judul dan deskripsi preview WhatsApp (Open Graph) sudah aktif di bagian <head>.
+   Kalau nanti mau menambahkan thumbnail gambar, taruh og-image.jpg (1200x630 px)
+   di folder yang sama, lalu aktifkan baris og:image di bagian <head> dengan URL
+   lengkap situsmu (https://...).
